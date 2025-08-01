@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon or "Pocket Monsters" search app</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+    <div id="all-in-one">
+        <!-- header section  -->
+        <header>
+            <img src="./images/RPG.jpg" alt="freeCodeCamp">
+            <h1 class="heading"> Role-Playing Games (RPG) Creature Search App</h1>
+        </header>
+        <!-- app section  -->
+        <div class="app-contaiiner">
+            <label for="search-input">Search for Creature Name or ID:</label>
+            <form>
+                <input placeholder="Enter a value" type="text" id="search-input">
+                <button type="button" id="search-button">Search</button>
+                <button type="reset" id="search-reset">Reset</button>
+            </form>
+            <div class="hidenInfo">
+                <div id="creature-name"></div>
+                <div id="creature-id"></div>
+                <div id="weight"></div>
+                <div id="height"></div>
+                <div id="types"></div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Base</th>
+                        <th>Stats</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HP:</td>
+                        <td id="hp"></td>
+                    </tr>
+                    <tr>
+                        <td>Attack:</td>
+                        <td id="attack"></td>
+                    </tr>
+                    <tr>
+                        <td>Defense:</td>
+                        <td id="defense"></td>
+                    </tr>
+                    <tr>
+                        <td>Sp. Attack:</td>
+                        <td id="special-attack"></td>
+                    </tr>
+                    <tr>
+                        <td>Sp. Defense:</td>
+                        <td id="special-defense"></td>
+                    </tr>
+                    <tr>
+                        <td>Speed:</td>
+                        <td id="speed"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
